@@ -176,3 +176,6 @@ cython_debug/
 # data files that should not be checked in
 **.csv
 **.json
+
+# AMS/IMO meteor shower list, downloaded by ams_showers.py (not redistributed)
+ams_meteor_shower_list.html
