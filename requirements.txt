@@ -1,4 +1,7 @@
+lxml
 matplotlib
-pandas
-scipy
 numpy
+pandas
+pytz
+requests
+skyfield
